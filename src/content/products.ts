@@ -3,7 +3,7 @@ import type { Product } from "./types";
 export const products: Product[] = [
   {
     name: "Locale Guard",
-    stack: ["TypeScript", "GitHub Actions", "npm"],
+    stack: ["TypeScript", "GitHub Actions", "npm", "MCP"],
     links: [
       {
         label: "GitHub",
@@ -17,10 +17,14 @@ export const products: Product[] = [
         label: "npm",
         href: "https://www.npmjs.com/package/locale-guard-cli",
       },
+      {
+        label: "MCP",
+        href: "https://www.npmjs.com/package/locale-guard-cli-mcp",
+      },
     ],
     highlights: [
       [
-        "Open-source GitHub Action and npm CLI, listed in the official ",
+        "Open-source GitHub Action, npm CLI, and MCP server, listed in the official ",
         {
           label: "i18next",
           href: "https://www.i18next.com/overview/plugins-and-utils#utils",
@@ -30,10 +34,10 @@ export const products: Product[] = [
           label: "vue-i18n",
           href: "https://github.com/intlify/vue-i18n/blob/master/docs/ecosystem/tools.md#locale-guard",
         },
-        " documentation, that checks translation files in pull requests and git hooks for vue-i18n, Nuxt, next-intl, react-intl, i18next, and Rails. On pull requests, it reports missing keys, broken placeholders, plural-form gaps, and untranslated text in one sticky comment with inline annotations.",
+        " documentation, that checks translation files in pull requests, git hooks, and AI agents such as Claude Code for vue-i18n, Nuxt, next-intl, react-intl, i18next, and Rails. On pull requests, it reports missing keys, broken placeholders, plural-form gaps, and untranslated text in one sticky comment with inline annotations.",
       ],
-      "Parses vue-i18n and ICU messages into an AST with their official parsers instead of regex, and fails only on the issues a pull request introduces, or reports all existing ones on every pull request or on a schedule. Runs safely on forks and is covered by 300+ tests.",
-      "Runs in CI on production projects, and found the translation bugs fixed in the open-source contributions below, all merged by the projects' maintainers.",
+      "Parses vue-i18n and ICU messages into an AST with their official parsers instead of regex, and fails only on the issues a pull request introduces, or reports all existing ones on every pull request or on a schedule. Runs safely on forks and is covered by 400+ tests.",
+      "Runs in CI on production projects, and found the translation bugs fixed in contributions to open-webui, dashy, and listmonk, all merged by the projects' maintainers.",
     ],
   },
   {
@@ -58,7 +62,7 @@ export const products: Product[] = [
       "Pinia",
       "Pusher",
       "Firebase FCM",
-      "Tap Payments",
+      "Payments",
     ],
     mainStack: "Nuxt.js",
     links: [{ label: "doworkss.com", href: "https://www.doworkss.com/" }],
@@ -76,7 +80,7 @@ export const products: Product[] = [
       "WebRTC",
       "Pusher",
       "Firebase FCM",
-      "Tap Payments",
+      "Payments",
     ],
     mainStack: "Nuxt.js",
     links: [
@@ -96,7 +100,7 @@ export const products: Product[] = [
       "WebRTC",
       "Pusher",
       "Firebase FCM",
-      "Tap Payments",
+      "Payments",
     ],
     mainStack: "Next.js",
     links: [{ label: "mazaady.com", href: "https://www.mazaady.com/" }],
@@ -105,7 +109,7 @@ export const products: Product[] = [
     ],
   },
   {
-    name: "JobSeek",
+    name: "JobSeekk",
     stack: [
       "Next.js (App Router)",
       "React",
