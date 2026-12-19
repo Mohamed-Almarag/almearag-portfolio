@@ -56,7 +56,7 @@ export const skills: SkillGroup[] = [
       "WebSockets (Pusher)",
       "Firebase (FCM)",
       "WebRTC",
-      "Tap Payments",
+      "Payment Gateways",
       "i18n & RTL",
       "Zod",
       "vee-validate",
@@ -80,7 +80,7 @@ export const skills: SkillGroup[] = [
   },
   {
     label: "AI-Assisted Development",
-    items: ["Claude", "Cursor", "Codex"],
+    items: ["Claude", "Cursor", "Codex", "MCP (Model Context Protocol)"],
   },
   {
     label: "Tools & Collaboration",
